@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - MetaBlog</title>
+    <link rel="stylesheet" href="dist/styles.css">
+    <script defer src="./register.js"></script>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="flex py-4 px-[10%] border-b border-gray-200 bg-white shadow-sm max-w-8xl">
+        <img src="./assets/icons/Union.svg" alt="">
+        <div class="text-xl font-medium pr-[20%] cursor-pointer">Meta<strong>Blog</strong></div>
+        <div class="flex space-x-24 items-center">
+        <nav class="hidden md:block">
+            <ul class="flex gap-7.5 position-relative">
+                <li><a href="#" class="text-gray-600 hover:text-black text-sm font-medium">Home</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-black text-sm font-medium">Write a Blog</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-black text-sm font-medium">My Blogs</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-black text-sm font-medium">Contact</a></li>
+            </ul>
+        </nav>
+          
+        </div>
+        <div class="position-absolute translate-x-[200%]">
+          <input type="text" placeholder="Search" class=" bg-gray-100 p-1.5 focus:outline-none focus:ring-1 focus:ring-gray-200 text-sm w-24 sm:w-32 rounded-md">  
+          <button class="bg-black text-white px-4 py-1.5 rounded-md text-sm hover:bg-gray-800 transition duration-150">Login</button>
+        </div>  
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-16">
+        <div class="max-w-xl mx-auto">
+            <h1 class="text-4xl font-bold text-center mb-12 text-gray-900">Register</h1>
+            
+            <form class="space-y-6">
+                <div>
+                    <input id="firstName"
+                        type="text" 
+                        placeholder="Enter your first name" 
+                        class="w-full bg-white px-6 py-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400"
+                    >
+                </div>
+                
+                <div>
+                    <input id="lastName"
+                        type="text" 
+                        placeholder="Enter your last name" 
+                        class="w-full bg-white px-6 py-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400"
+                    >
+                </div>
+                
+                <div>
+                    <input id="emailInput"
+                        type="email" 
+                        placeholder="Enter your email" 
+                        class="w-full bg-white px-6 py-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400"
+                    >
+                </div>
+                
+                <div>
+                    <input id="passwordInput"
+                        type="password" 
+                        placeholder="Enter your password" 
+                        class="w-full bg-white px-6 py-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400"
+                    >
+                </div>
+
+                <div class="flex flex-row gap-1">
+                    <p>Have already your account?</p>
+                    <a class="text-zinc-400" href="./login.html">Login</a>
+                </div>
+                
+                <button id="submitBtn"
+                    type="submit" 
+                    class="w-full bg-yellow-400 text-gray-900 font-semibold py-4 rounded-lg hover:bg-yellow-500 transition"
+                >
+                    Register
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 mt-20">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+                <!-- About -->
+                <div class="pl-40">
+                    <h3 class="font-bold text-gray-900 mb-4">About</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam
+                    </p>
+                    <p class="text-sm"><span class="font-semibold">Email:</span> info@jstemplate.net</p>
+                    <p class="text-sm"><span class="font-semibold">Phone:</span> 880 123 456 789</p>
+                </div>
+                
+                <!-- Quick Link -->
+                <div class="pl-90">
+                    <h3 class="font-bold text-gray-900 mb-4">Quick Link</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:text-gray-900">Home</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Write a Blog</a></li>
+                        <li><a href="#" class="hover:text-gray-900">My Blogs</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Category -->
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-4">Category</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:text-gray-900">Lifestyle</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Technology</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Travel</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Business</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Economy</a></li>
+                        <li><a href="#" class="hover:text-gray-900">Sports</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer -->
+            <div class="border-t mt-8 pt-8 flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <div class="w-8 h-8 bg-gray-900 rounded-full flex items-center justify-center text-white font-bold">B</div>
+                    <div>
+                        <div class="font-semibold">MetaBlog</div>
+                        <div class="text-xs text-gray-600">© JS Template 2023. All Rights Reserved.</div>
+                    </div>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600">
+                    <a href="#" class="hover:text-gray-900">Terms of Use</a>
+                    <a href="#" class="hover:text-gray-900">Privacy Policy</a>
+                    <a href="#" class="hover:text-gray-900">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

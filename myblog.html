@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dist/styles.css">
+    <script defer src="./myblog.js"></script>
+</head>
+<body id="body">
+    <header class="flex py-4 border-b border-gray-200 bg-white shadow-sm max-w-8xl">
+        <img src="./assets/icons/Union.svg" alt="">
+        <div class="text-xl font-medium pr-[30%] cursor-pointer">Meta<strong>Blog</strong></div>
+        <div class="flex space-x-24 items-center">
+        <nav class="hidden md:block">
+            <ul class="flex gap-10 position-relative">
+                <li><a href="./homepage.html" class="text-gray-600 hover:text-black text-sm font-medium">Home</a></li>
+                <li><a href="./writepage.html" class="text-gray-600 hover:text-black text-sm font-medium">Write a Blog</a></li>
+                <li><a href="./myblog.html" class="text-gray-600 hover:text-black text-sm font-medium">My Blogs</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-black text-sm font-medium">Contact</a></li>
+            </ul>
+        </nav>
+          <div class="pr-2">
+            <button id="darkmodeBtn" class="bg-red-600 p-1 rounded-md">Enable Darkmode</button>
+          </div>
+        </div>
+        <div class="">
+          <input id="searchInput" type="text" placeholder="Search" class=" bg-gray-100 p-1.5 focus:outline-none focus:ring-1 focus:ring-gray-200 text-sm w-24 sm:w-32 rounded-md">  
+          <button class="bg-black text-white px-4 py-1.5 rounded-md text-sm hover:bg-gray-800 transition duration-150">Login</button>
+        </div>  
+    </header>
+   <main>
+
+    <div id="myBlogs" class="grid grid-cols-3 md:grid-cols-6 gap-6 p-5"></div>      
+    <div class="flex justify-center py-20">
+      <button id="viewMoreBtn" class="flex justify-center text-xl py-4 border w-[10%] cursor-pointer">View More</button>
+      <button id="viewLessBtn" class="flex justify-center text-xl py-4 border w-[10%] cursor-pointer">View Less</button>
+    </div>
+
+    </main>
+
+    <footer id="footer" class="bg-gray-100 mt-10 pt-10 px-10 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-4 gap-10 pb-8 border-b border-gray-300">
+            
+            <div class="col-span-2 sm:col-span-2">
+                <h4 class="text-lg font-bold mb-4 text-gray-900">About</h4>
+                <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+                <p class="text-gray-600 text-sm">Email: <span class="text-gray-800 font-medium">info@example.net</span></p>
+                <p class="text-gray-600 text-sm">Phone: <span class="text-gray-800 font-medium">(123) 456-7890</span></p>
+            </div>
+            
+           <div>
+                <h4 class="text-lg font-bold mb-4 text-gray-900">Category</h4>
+                <div id="categoriesContainer">
+                
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-between items-center py-4 max-w-6xl mx-auto">
+            <p class="font-medium text-xl mb-2 sm:mb-0">Meta<strong>Blog</strong></p>
+            <p class="text-gray-600 text-xs mb-2 sm:mb-0">© 2023. All Rights Reserved.</p>
+            <nav class="flex space-x-4 text-xs">
+                <a href="#" class="text-gray-600 hover:text-gray-800">Terms of Use</a>
+                <a href="#" class="text-gray-600 hover:text-gray-800">Privacy Policy</a>
+                <a href="#" class="text-gray-600 hover:text-gray-800">Cookie Policy</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>

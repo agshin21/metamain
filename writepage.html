@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dist/styles.css">
+    <script defer src="./writepage.js"></script>
+</head>
+<body>
+    <header class="flex py-4 px-[10%] border-b border-gray-200 bg-white shadow-sm max-w-8xl">
+        <img src="./assets/icons/Union.svg" alt="">
+        <div class="text-xl font-medium cursor-pointer pr-55">Meta<strong>Blog</strong></div>
+        <div class="flex space-x-24 items-center">
+        <nav class="hidden md:block">
+            <ul class="flex gap-10 position-relative">
+                <li><a href="./homepage.html" class="text-gray-600 hover:text-black text-sm font-medium">Home</a></li>
+                <li><a href="./writepage.html" class="text-gray-600 hover:text-black text-sm font-medium">Write a Blog</a></li>
+                <li><a href="./myblog.html" class="text-gray-600 hover:text-black text-sm font-medium">My Blogs</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-black text-sm font-medium">Contact</a></li>
+            </ul>
+        </nav>
+          
+        </div>
+        <div class="position-absolute translate-x-[200%]">
+          <input type="text" placeholder="Search" class=" bg-gray-100 p-1.5 focus:outline-none focus:ring-1 focus:ring-gray-200 text-sm w-24 sm:w-32 rounded-md">  
+          <button class="bg-black text-white px-4 py-1.5 rounded-md text-sm hover:bg-gray-800 transition duration-150">Login</button>
+        </div>  
+    </header>
+
+    <main>
+        <div class="flex justify-center py-24 text-5xl font-semibold">
+          <h1>Write a new blog</h1>
+        </div>
+    <div class="flex flex-col gap-5">
+        <div class="flex justify-center">
+            <input id="blogTitle" type="text" placeholder="Add title for blog" class="pr-[30%] border py-[1%] px-[1%]">
+        </div>
+
+        <div class="flex justify-center">
+            <select id="blogCategory" name="" aria-placeholder="Select Category" class="border py-[1%] px-70">
+                <option value="all">All</option>
+                <option value="lifestyle">Lifestyle</option>
+                <option value="technology">Technology</option>
+                <option value="travel">Travel</option>
+                <option value="business">Business</option>
+                <option value="economy">Economy</option>
+                <option value="sports">Sports</option>
+            </select>
+        </div>
+
+        <div class="flex justify-center">
+            <textarea id="blogDesc" type="text" placeholder="Add your blog content" class="border px-62 py-4"></textarea>
+        </div>
+
+        <div class="flex justify-center">
+            <input id="blogImageFile" type="file" accept="image/*" placeholder="Add image" class="border py-30 px-45">
+        </div>
+
+        <div class="flex justify-center">
+            <button id="blogCrtBtn" class="bg-yellow-500 px-[18.5%] py-2.5 text-xl">Submit</button>
+        </div>
+    </div>
+    </main>
+
+    <footer class="bg-gray-100 mt-10 pt-10 px-10 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-4 gap-10 pb-8 border-b border-gray-300">
+            
+            <div class="col-span-2 sm:col-span-2">
+                <h4 class="text-lg font-bold mb-4 text-gray-900">About</h4>
+                <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+                <p class="text-gray-600 text-sm">Email: <span class="text-gray-800 font-medium">info@example.net</span></p>
+                <p class="text-gray-600 text-sm">Phone: <span class="text-gray-800 font-medium">(123) 456-7890</span></p>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-bold mb-4 text-gray-900">Quick Link</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-600 hover:text-gray-800 text-sm">Home</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-gray-800 text-sm">Write a Blog</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-gray-800 text-sm">My Blogs</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-gray-800 text-sm">Contact</a></li>
+                </ul>
+            </div>
+            
+              <div>
+                <h4 class="text-lg font-bold mb-4 text-gray-900">Category</h4>
+                <div id="categoriesContainer">
+                
+              </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-between items-center py-4 max-w-6xl mx-auto">
+            <p class="font-medium text-xl mb-2 sm:mb-0">Meta<strong>Blog</strong></p>
+            <p class="text-gray-600 text-xs mb-2 sm:mb-0">© 2023. All Rights Reserved.</p>
+            <nav class="flex space-x-4 text-xs">
+                <a href="#" class="text-gray-600 hover:text-gray-800">Terms of Use</a>
+                <a href="#" class="text-gray-600 hover:text-gray-800">Privacy Policy</a>
+                <a href="#" class="text-gray-600 hover:text-gray-800">Cookie Policy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
